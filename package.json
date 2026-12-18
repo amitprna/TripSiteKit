@@ -1,0 +1,37 @@
+{
+  "name": "trip-site-kit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/split-geo.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/split-geo.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "geo": "node scripts/build-geo.mjs",
+    "evenings": "node scripts/build-evenings.mjs",
+    "region": "node scripts/build-region.mjs",
+    "art": "node scripts/gen-art.mjs",
+    "streets": "node scripts/build-streets.mjs",
+    "deploy": "powershell -ExecutionPolicy Bypass -File scripts/deploy.ps1",
+    "secrets": "powershell -ExecutionPolicy Bypass -File scripts/push-secrets.ps1",
+    "teardown": "powershell -ExecutionPolicy Bypass -File scripts/teardown.ps1"
+  },
+  "dependencies": {
+    "motion": "^14.9.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.2.1",
+    "rolldown": "^1.0.0-beta.50",
+    "sharp": "^0.35.5",
+    "topojson-client": "^3.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "world-atlas": "^2.0.2"
+  }
+}

@@ -1,0 +1,7 @@
+# Short address for your trip site: this free Netlify site proxies every path to CloudFront.
+# scripts/deploy.ps1 updates the CloudFront domain automatically. Then drop this folder onto https://app.netlify.com/drop
+[[redirects]]
+  from = "/*"
+  to = "https://YOUR-DISTRIBUTION.cloudfront.net/:splat"
+  status = 200
+  force = true

@@ -1,0 +1,21 @@
+{
+  "paint": {
+    "reykjavik": "Reykjavik colourful corrugated-iron houses and Hallgrimskirkja church tower with Mount Esja behind",
+    "airport": "A Nordic airport terminal with a passenger jet and low volcanic hills behind",
+    "hotel": "A cosy Nordic boutique hotel with timber cladding and warm lit windows",
+    "hallgrimskirkja": "Hallgrimskirkja church in Reykjavik with its stepped basalt-column concrete facade",
+    "harpa": "Harpa concert hall in Reykjavik with its shimmering geometric glass honeycomb facade by the harbour",
+    "sky-lagoon": "A geothermal infinity lagoon overlooking the North Atlantic ocean with soft steam rising",
+    "golden-circle": "Gullfoss two-tier waterfall cascading into a rugged canyon with mist and green moss",
+    "south-coast": "Skogafoss tall single waterfall plunging down dark basalt cliffs with a rainbow in the mist",
+    "snaefellsnes": "Kirkjufell cone-shaped mountain beside a small waterfall and coastal bay",
+    "blue-lagoon": "Milky turquoise geothermal pool surrounded by dark mossy lava rocks with soft steam"
+  },
+  "badge": {
+    "golden-circle": "A geyser erupting a column of water beside mossy volcanic hills",
+    "south-coast": "A tall waterfall over dark cliffs with black sand beach and sea stacks",
+    "snaefellsnes": "A distinctive pointed coastal mountain beside a small red-roofed church",
+    "blue-lagoon": "A bright blue geothermal pool with wisps of steam and dark lava rocks",
+    "reykjanes": "A red-and-white coastal lighthouse on dark basalt cliffs"
+  }
+}

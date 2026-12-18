@@ -1,0 +1,87 @@
+{
+  "built": "2027-01-01T00:00:00.000Z",
+  "routes": {
+    "arrivalKef": {
+      "name": "arrival-kef",
+      "legs": [
+        {
+          "mode": "bus",
+          "line": "Flybus",
+          "towards": "Reykjavík (Bus Stop #10 Hlemmur)",
+          "from": { "name": "Keflavík International Airport (KEF)", "lat": 63.985, "lon": -22.6056, "time": "18:15", "platform": null },
+          "to": { "name": "Center Hotels Laugavegur", "lat": 64.1445, "lon": -21.9195, "time": "19:00" },
+          "stops": [
+            { "name": "Vogar junction", "lat": 63.972, "lon": -22.385, "time": "18:30" },
+            { "name": "Hafnarfjörður", "lat": 64.067, "lon": -21.951, "time": "18:45" },
+            { "name": "BSÍ Terminal", "lat": 64.1375, "lon": -21.9345, "time": "18:54" }
+          ],
+          "minutes": 45,
+          "meters": 50200,
+          "path": [[63.985, -22.6056], [63.972, -22.385], [64.006, -22.145], [64.067, -21.951], [64.1375, -21.9345], [64.1445, -21.9195]]
+        }
+      ]
+    },
+    "departureKef": {
+      "name": "departure-kef",
+      "legs": [
+        {
+          "mode": "bus",
+          "line": "Flybus",
+          "towards": "Keflavík Airport (KEF)",
+          "from": { "name": "Center Hotels Laugavegur", "lat": 64.1445, "lon": -21.9195, "time": "04:45", "platform": null },
+          "to": { "name": "Keflavík International Airport (KEF)", "lat": 63.985, "lon": -22.6056, "time": "05:30" },
+          "stops": [
+            { "name": "BSÍ Terminal", "lat": 64.1375, "lon": -21.9345, "time": "04:55" },
+            { "name": "Hafnarfjörður", "lat": 64.067, "lon": -21.951, "time": "05:05" }
+          ],
+          "minutes": 45,
+          "meters": 50200,
+          "path": [[64.1445, -21.9195], [64.1375, -21.9345], [64.067, -21.951], [64.006, -22.145], [63.972, -22.385], [63.985, -22.6056]]
+        }
+      ]
+    }
+  },
+  "approach": {},
+  "walks": {
+    "reykjavik-walk": {
+      "minutes": 35,
+      "meters": 2800,
+      "path": [[64.1445, -21.9195], [64.1417, -21.9266], [64.1449, -21.9308], [64.1462, -21.9422], [64.1504, -21.9326]]
+    },
+    "wk-snaefellsnes": {
+      "minutes": 45,
+      "meters": 2900,
+      "path": [[64.769, -23.625], [64.766, -23.627], [64.758, -23.638], [64.751, -23.649]]
+    }
+  },
+  "evenings": {
+    "hallgrimskirkja": {
+      "name": "evening-hallgrimskirkja",
+      "legs": [{ "mode": "walk", "line": null, "towards": null, "from": { "name": "Center Hotels Laugavegur", "lat": 64.1445, "lon": -21.9195, "time": "" }, "to": { "name": "Hallgrímskirkja", "lat": 64.1417, "lon": -21.9266, "time": "" }, "stops": [], "minutes": 10, "meters": 750, "path": [[64.1445, -21.9195], [64.1432, -21.9228], [64.1417, -21.9266]] }]
+    },
+    "harpa": {
+      "name": "evening-harpa",
+      "legs": [{ "mode": "walk", "line": null, "towards": null, "from": { "name": "Center Hotels Laugavegur", "lat": 64.1445, "lon": -21.9195, "time": "" }, "to": { "name": "Harpa Concert Hall", "lat": 64.1504, "lon": -21.9326, "time": "" }, "stops": [], "minutes": 18, "meters": 1400, "path": [[64.1445, -21.9195], [64.1471, -21.9265], [64.1504, -21.9326]] }]
+    }
+  },
+  "regions": {
+    "south-coast": {
+      "drive": { "km": 187, "minutes": 150, "path": [[64.1445, -21.9195], [63.933, -21.0], [63.6156, -19.9886], [63.5321, -19.5114], [63.4044, -19.045]] },
+      "roads": [
+        { "ids": ["base", "thingvellir", "geysir", "gullfoss", "seljalandsfoss", "skogafoss", "vik"], "km": 325, "minutes": 270, "path": [[64.1445, -21.9195], [64.2559, -21.1295], [64.3104, -20.3024], [64.3271, -20.1199], [64.0, -20.35], [63.6156, -19.9886], [63.5321, -19.5114], [63.4044, -19.045]] }
+      ],
+      "lakes": [],
+      "cable": []
+    }
+  },
+  "rivers": [],
+  "parks": [],
+  "lakes": [],
+  "roads": [],
+  "countries": [
+    {
+      "name": "Iceland",
+      "rings": [[[63.4, -19.0], [63.6, -20.5], [63.85, -22.7], [64.15, -22.0], [64.75, -23.8], [65.5, -24.5], [66.3, -22.5], [66.5, -16.0], [65.2, -13.6], [64.0, -15.8], [63.4, -19.0]]]
+    }
+  ]
+}

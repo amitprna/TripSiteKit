@@ -1,0 +1,717 @@
+{
+  "trip": {
+    "title": "Iceland Trip",
+    "shortTitle": "Iceland",
+    "kicker": "Iceland trip",
+    "subtitle": "14–19 May 2027",
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "language": "Icelandic",
+    "currency": "ISK",
+    "start": "2027-05-14",
+    "end": "2027-05-19",
+    "tz": "Atlantic/Reykjavik",
+    "tzOffset": "+00:00",
+    "heroArt": "reykjavik",
+    "seasonLabel": "May",
+    "hub": { "name": "Reykjavík", "lat": 64.1466, "lon": -21.9426 },
+    "typicalWeather": { "max": 9, "min": 4, "code": 2 },
+    "places": {
+      "hotel": {
+        "name": "Center Hotels Laugavegur",
+        "address": "Laugavegur 95–99, 101 Reykjavík",
+        "lat": 64.1445,
+        "lon": -21.9195,
+        "art": "hotel",
+        "maps": "https://maps.google.com/?q=Laugavegur+95+Reykjavik",
+        "checkIn": "2027-05-14",
+        "checkInFrom": "15:00",
+        "checkOut": "2027-05-19",
+        "checkOutBy": "11:00",
+        "nights": 5,
+        "breakfast": "07:00–10:00 buffet included (skyr, rye bread, hot options)",
+        "station": "Bus Stop #10 Hlemmur (2 min walk for Flybus and day tours)",
+        "phone": "+354 595 8560"
+      },
+      "airport": {
+        "name": "Keflavík International Airport (KEF)",
+        "address": "235 Keflavík, Iceland",
+        "lat": 63.985,
+        "lon": -22.6056,
+        "art": "airport"
+      }
+    },
+    "mapFacts": {
+      "arrival": { "frequency": "Flybus every 35–40 min after landings", "zoneNote": "45 min drive along Reykjanesbraut (Route 41)" },
+      "departure": { "frequency": "Allow 3 h before international flights", "zoneNote": "Drop rental car or take Flybus from Bus Stop #10" }
+    }
+  },
+  "bases": [
+    {
+      "id": "blr",
+      "name": "Bengaluru",
+      "via": "via London",
+      "note": "Overnight to London Heathrow, then Icelandair straight into Keflavík.",
+      "airport": "BLR",
+      "tz": "Asia/Kolkata",
+      "arrivalRoute": "arrivalKef",
+      "departureRoute": "departureKef",
+      "flights": [
+        {
+          "id": "blr-out-1", "date": "2027-05-14", "no": "BA118", "airline": "British Airways",
+          "from": "BLR", "fromCity": "Bengaluru", "dep": "07:00", "depTerm": "T2",
+          "to": "LHR", "toCity": "London", "arr": "13:05", "arrTerm": "T5",
+          "mins": 635, "aircraft": "Boeing 787-9", "meal": "Hot meal + snack",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 8040,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        },
+        {
+          "id": "blr-out-2", "date": "2027-05-14", "no": "FI455", "airline": "Icelandair",
+          "from": "LHR", "fromCity": "London", "dep": "15:25", "depTerm": "T2",
+          "to": "KEF", "toCity": "Reykjavík", "arr": "17:35", "arrTerm": "Main",
+          "mins": 190, "aircraft": "Boeing 737 MAX 8", "meal": "Buy on board",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 1895,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        },
+        {
+          "id": "blr-back-1", "date": "2027-05-19", "no": "FI450", "airline": "Icelandair",
+          "from": "KEF", "fromCity": "Reykjavík", "dep": "07:40", "depTerm": "Main",
+          "to": "LHR", "toCity": "London", "arr": "11:45", "arrTerm": "T2",
+          "mins": 185, "aircraft": "Boeing 737 MAX 8", "meal": "Buy on board",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 1895,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        },
+        {
+          "id": "blr-back-2", "date": "2027-05-19", "no": "BA119", "airline": "British Airways",
+          "from": "LHR", "fromCity": "London", "dep": "14:25", "depTerm": "T5",
+          "to": "BLR", "toCity": "Bengaluru", "arr": "04:55", "arrTerm": "T2", "arrNextDay": true,
+          "mins": 600, "aircraft": "Boeing 787-9", "meal": "Hot meal + breakfast",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 8040,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "lhr-out", "date": "2027-05-14", "airport": "LHR", "city": "London Heathrow",
+          "from": "13:05", "to": "15:25", "length": "2 h 20 min",
+          "flow": ["Follow purple Flight Connections signs to Terminal 2 bus", "Clear security in T2 (liquids in 100 ml bag)", "Board Icelandair FI455 at T2A/B gates"],
+          "tips": ["Allow 40 min for the T5 → T2 airside transfer bus.", "Free drinking water fountains sit just past security."]
+        }
+      ]
+    },
+    {
+      "id": "lon",
+      "name": "London",
+      "via": "direct",
+      "note": "Direct afternoon flight from Heathrow Terminal 2.",
+      "airport": "LHR",
+      "tz": "Europe/London",
+      "arrivalRoute": "arrivalKef",
+      "departureRoute": "departureKef",
+      "flights": [
+        {
+          "id": "lon-out-1", "date": "2027-05-14", "no": "FI455", "airline": "Icelandair",
+          "from": "LHR", "fromCity": "London", "dep": "15:25", "depTerm": "T2",
+          "to": "KEF", "toCity": "Reykjavík", "arr": "17:35", "arrTerm": "Main",
+          "mins": 190, "aircraft": "Boeing 737 MAX 8", "meal": "Buy on board",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 1895,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        },
+        {
+          "id": "lon-back-1", "date": "2027-05-19", "no": "FI450", "airline": "Icelandair",
+          "from": "KEF", "fromCity": "Reykjavík", "dep": "07:40", "depTerm": "Main",
+          "to": "LHR", "toCity": "London", "arr": "11:45", "arrTerm": "T2",
+          "mins": 185, "aircraft": "Boeing 737 MAX 8", "meal": "Buy on board",
+          "baggage": "1 × 23 kg", "operatedBy": null, "km": 1895,
+          "bags": { "checked": "1 × 23 kg", "cabin": "1 × 10 kg", "personal": "1 small backpack" }
+        }
+      ],
+      "layovers": []
+    }
+  ],
+  "places": {
+    "hallgrimskirkja": {
+      "name": "Hallgrímskirkja & Skólavörðustígur",
+      "lat": 64.1417, "lon": -21.9266, "art": "hallgrimskirkja",
+      "blurb": "Reykjavík's basalt-column church and the rainbow street leading down to the harbour. Take the lift to the tower before 19:30 for panoramic views over colourful roofs and Mount Esja.",
+      "stop": "10 min walk from hotel"
+    },
+    "harpa": {
+      "name": "Harpa Concert Hall & Old Harbour",
+      "lat": 64.1504, "lon": -21.9326, "art": "harpa",
+      "blurb": "Geometric basalt-glass facade designed with Olafur Eliasson. Free to walk inside; pair with a sunset harbour stroll along the Sun Voyager sculpture.",
+      "stop": "18 min walk along the waterfront"
+    },
+    "sky-lagoon": {
+      "name": "Sky Lagoon",
+      "lat": 64.1165, "lon": -21.9462, "art": "sky-lagoon",
+      "blurb": "Geothermal ocean-edge infinity pool 12 minutes south of downtown. Book the 7-step ritual (cold plunge, sauna with ocean window, salt scrub) for late evening light.",
+      "stop": "12 min drive or taxi from hotel"
+    }
+  },
+  "days": [
+    {
+      "date": "2027-05-14", "kind": "travel", "title": "Arrive in Reykjavík", "map": "arrival",
+      "summary": "Land at Keflavík, pick up the rental car or catch the Flybus into town, check in on Laugavegur, and take an easy walk up to Hallgrímskirkja in late evening light.",
+      "evening": "hallgrimskirkja", "art": "airport"
+    },
+    {
+      "date": "2027-05-15", "kind": "explore", "title": "Reykjavík on foot & Sky Lagoon", "map": "explore",
+      "summary": "Slow morning in 101 Reykjavík: cinnamon buns at Brauð & Co, Old Harbour, Harpa's glass hall, and an evening geothermal soak at Sky Lagoon.",
+      "evening": "sky-lagoon", "art": "reykjavik"
+    },
+    {
+      "date": "2027-05-16", "kind": "weekend", "title": "South Coast & Golden Circle", "map": "weekend",
+      "summary": "Two-day road loop covering Þingvellir, Geysir, Gullfoss, Seljalandsfoss, Skógafoss, and Reynisfjara black sand beach.",
+      "weekend": true, "art": "south-coast"
+    },
+    {
+      "date": "2027-05-17", "kind": "weekend", "title": "South Coast & Glacier Lagoon", "map": "weekend",
+      "summary": "Second day of the road trip along the South Coast before looping back to Reykjavík in the late evening.",
+      "weekend": true, "art": "south-coast"
+    },
+    {
+      "date": "2027-05-18", "kind": "explore", "title": "Snæfellsnes or Blue Lagoon", "map": "explore",
+      "summary": "Flexible day: drive the dramatic Snæfellsnes Peninsula (Kirkjufell, Arnarstapi cliffs) or take a relaxed afternoon at the Blue Lagoon and Old Harbour.",
+      "evening": "harpa", "art": "snaefellsnes"
+    },
+    {
+      "date": "2027-05-19", "kind": "travel", "title": "Fly home from Keflavík", "map": "departure",
+      "summary": "Early departure from Reykjavík along Route 41 to Keflavík Airport, tax-refund counter before security, and flights home.",
+      "art": "airport"
+    }
+  ],
+  "features": [
+    {
+      "dates": ["2027-05-14", "2027-05-15"],
+      "place": "hallgrimskirkja",
+      "kicker": "First evening in Reykjavík",
+      "icon": "spark",
+      "art": "hallgrimskirkja",
+      "title": "Long May daylight & geothermal pools",
+      "text": "In mid-May sunset is after 22:30 and twilight lasts all night. After a flight, nothing resets jet lag like a warm local geothermal pool — Sundhöllin is 4 minutes from the hotel and costs 1,330 ISK.",
+      "items": [
+        { "name": "Sundhöllin public pool", "what": "Historic indoor and rooftop hot tubs right behind Hallgrímskirkja (1,330 ISK)." },
+        { "name": "Brauð & Co", "what": "Warm sourdough cinnamon rolls straight from the oven from 06:30." },
+        { "name": "Bæjarins Beztu Pylsur", "what": "Reykjavík's famous lamb hot dog stand by the harbour — order 'eina með öllu' (one with everything)." }
+      ],
+      "terms": [
+        ["Sundlaug", "Geothermal swimming pool (shower thoroughly without swimwear first)"],
+        ["Heitur pottur", "Outdoor hot tub — usually 38°C to 44°C"],
+        ["Góðan daginn", "Good day / hello"]
+      ]
+    },
+    {
+      "dates": ["2027-05-18"],
+      "place": "harpa",
+      "kicker": "Final evening",
+      "icon": "compass",
+      "art": "harpa",
+      "title": "Harpa, Sun Voyager & Old Harbour",
+      "text": "Walk along Sæbraut waterfront for views across Faxaflói Bay toward Mount Esja, step inside Harpa's geometric glass atrium, and grab seafood soup or fresh rye bread at the harbour.",
+      "items": [
+        { "name": "Harpa atrium", "what": "Free entry; climb the upper balconies for the best light through the glass bricks." },
+        { "name": "Sun Voyager (Sólfar)", "what": "Steel Viking-ship dream sculpture on the waterfront, 6 min east of Harpa." }
+      ]
+    }
+  ],
+  "weekend": {
+    "title": "Road trip options",
+    "heading": "🧳 Two-day road trip · Sun 16 – Mon 17 May",
+    "from": "2027-05-16",
+    "to": "2027-05-17",
+    "pick": "south-coast",
+    "why": "Packs Iceland's greatest hits — waterfalls you can walk behind, basalt sea stacks, and glacier views — into one unforgettable paved Ring Road drive.",
+    "plan": "Pick up a shared SUV early Sunday morning and loop the Golden Circle + South Coast, or base in Vík for one night to beat tour buses at every waterfall.",
+    "note": "Costs assume 4 travellers splitting one 4x4 SUV, fuel, and a guesthouse in Vík.",
+    "goLabel": "Out",
+    "backLabel": "Back",
+    "options": [
+      {
+        "id": "south-coast",
+        "kind": "drive",
+        "name": "Golden Circle & South Coast",
+        "country": "Iceland",
+        "lat": 63.4186,
+        "lon": -19.006,
+        "art": "south-coast",
+        "travel": "2 h 30 min drive to Vík",
+        "cost": "ISK 42,000 (~€280)",
+        "mins": 150,
+        "mode": "car",
+        "by": "Rental SUV on paved Route 1 (Ring Road)",
+        "go": "Leave Reykjavík 08:00 via Þingvellir → Geysir → Gullfoss, then head south to Vík.",
+        "back": "Leave Vík Monday afternoon via Dyrhólaey, Skógafoss, and Seljalandsfoss; back by 20:00.",
+        "stay": "1 night guesthouse in Vík (ISK 18,000 per person)",
+        "eat": "Soup Company in Vík (lava soup in a bread bowl) + Krónan supermarket snacks",
+        "pass": "Parking fees ~1,000 ISK per major sight via Parka app",
+        "see": ["Þingvellir tectonic rift", "Strokkur geyser & Gullfoss waterfall", "Seljalandsfoss & Skógafoss", "Reynisfjara black sand beach"],
+        "pros": ["100% paved roads, zero F-road river crossings", "Every sight is free except modest parking fees", "Long May daylight lets you visit popular stops at quiet hours"],
+        "cons": ["Weather changes every 20 minutes — pack waterproof shells", "Strong ocean sneaker waves at Reynisfjara (never turn your back on the sea)"],
+        "mapTitle": "🗺️ Stops on the Golden Circle & South Coast drive",
+        "walkWhy": "Drive the Golden Circle clockwise on Day 1, overnight in Vík, and explore the dramatic waterfalls and black sand coast on Day 2.",
+        "driveFacts": "520 km total loop · 100% paved · ~7 h driving across 2 days",
+        "groupLabel": "All four",
+        "seasonTitle": "📅 Mid-May road and weather notes",
+        "vehicleTitle": "🚗 Rental car and driving rules in Iceland",
+        "peaks": [
+          { "n": "Eyjafjallajökull", "m": "1,651 m", "ll": [63.633, -19.622] },
+          { "n": "Mýrdalsjökull", "m": "1,493 m", "ll": [63.633, -19.12] }
+        ],
+        "stops": [
+          { "id": "base", "name": "Reykjavík (Hotel)", "lat": 64.1445, "lon": -21.9195, "kind": "base", "note": "Pick up the car early and stock up on snacks at Bónus or Krónan before leaving town." },
+          { "id": "thingvellir", "name": "Þingvellir National Park", "lat": 64.2559, "lon": -21.1295, "from": "45 min from Reykjavík", "time": "1 h 15 min", "cost": "1,000 ISK parking", "note": "Walk between the North American and Eurasian tectonic plates along Almannagjá gorge to Öxarárfoss." },
+          { "id": "geysir", "name": "Geysir Geothermal Area", "lat": 64.3104, "lon": -20.3024, "from": "50 min east", "time": "45 min", "cost": "1,000 ISK parking", "note": "Strokkur erupts every 6–10 minutes up to 20 metres high. Stand upwind to avoid steam." },
+          { "id": "gullfoss", "name": "Gullfoss Waterfall", "lat": 64.3271, "lon": -20.1199, "from": "10 min east", "time": "45 min", "cost": "Free", "note": "Massive two-tier waterfall plunging into Hvítá canyon. Walk both the upper and lower viewpoints." },
+          { "id": "seljalandsfoss", "name": "Seljalandsfoss & Gljúfrabúi", "lat": 63.6156, "lon": -19.9886, "from": "1 h 40 min south", "time": "1 h", "cost": "1,000 ISK parking", "note": "Walk behind the curtain of water (waterproof jacket essential), then walk 5 min north to hidden Gljúfrabúi." },
+          { "id": "skogafoss", "name": "Skógafoss", "lat": 63.5321, "lon": -19.5114, "from": "25 min east", "time": "1 h", "cost": "1,000 ISK parking", "note": "60-metre waterfall with frequent rainbows; climb the 527 steps on the right for views along the river." },
+          { "id": "vik", "name": "Vík & Reynisfjara Beach", "lat": 63.4044, "lon": -19.045, "from": "30 min east", "time": "Overnight", "cost": "1,000 ISK parking", "note": "Basalt columns and Reynisdrangar sea stacks. Obey the beach warning lights strictly — stay well back from the surf." }
+        ],
+        "roads": [["base", "thingvellir", "geysir", "gullfoss", "seljalandsfoss", "skogafoss", "vik"]],
+        "cable": [],
+        "days": [
+          {
+            "date": "Sun 16 May", "title": "Golden Circle to Vík", "note": "Start early to beat coach tours at Þingvellir.",
+            "items": [
+              { "time": "08:00", "label": "Leave Reykjavík", "detail": "Coffee + groceries at Krónan on the way out", "mode": "car" },
+              { "time": "08:50", "label": "Þingvellir National Park", "detail": "Almannagjá canyon walk + Öxarárfoss", "mode": "walk" },
+              { "time": "11:00", "label": "Geysir & Gullfoss", "detail": "Lunch at Friðheimar tomato greenhouse (book ahead)", "mode": "walk" },
+              { "time": "16:30", "label": "Check in at Vík", "detail": "Evening visit to Reynisfjara beach & basalt church hilltop", "mode": "car" }
+            ]
+          },
+          {
+            "date": "Mon 17 May", "title": "Waterfalls back to Reykjavík", "note": "Early light at Skógafoss is magical before 10:00.",
+            "items": [
+              { "time": "08:30", "label": "Dyrhólaey cliffs", "detail": "Look for puffins nesting on the cliff edges in May", "mode": "walk" },
+              { "time": "10:15", "label": "Skógafoss", "detail": "Base view + upper trail above the falls", "mode": "walk" },
+              { "time": "12:30", "label": "Seljalandsfoss & Gljúfrabúi", "detail": "Bring waterproof shell and trousers", "mode": "walk" },
+              { "time": "16:30", "label": "Back in Reykjavík", "detail": "Warm up with soup or local pool", "mode": "car" }
+            ]
+          }
+        ],
+        "budget": [
+          { "what": "4x4 SUV rental (2 days + gravel protection)", "total": "ISK 46,000", "each": "ISK 11,500" },
+          { "what": "Fuel (~520 km)", "total": "ISK 16,000", "each": "ISK 4,000" },
+          { "what": "Guesthouse in Vík (1 night)", "total": "ISK 72,000", "each": "ISK 18,000" },
+          { "what": "Parking & food", "total": "ISK 34,000", "each": "ISK 8,500" },
+          { "what": "Total estimate", "total": "ISK 168,000", "each": "ISK 42,000 (~€280)", "sum": true }
+        ],
+        "budgetNote": "Splitting a car four ways costs roughly half as much as two guided bus tours.",
+        "open": ["Ring Road (Route 1) and Golden Circle open year-round", "Puffins arrive on Dyrhólaey cliffs by May", "All major waterfalls and coastal viewpoints accessible"],
+        "closed": ["Interior Highland F-roads (Landmannalaugar, Þórsmörk) remain closed until mid-June"],
+        "skip": ["Helicopter glacier tours (ISK 70,000+ per person)"],
+        "van": [
+          "**Check road.is and vedur.is** every morning before driving — wind gusts matter more than snow in May.",
+          "**Hold car doors with both hands** when opening them in high wind; wind damage is not covered by basic insurance.",
+          "**Speed limit** is 90 km/h on paved rural roads and 50 km/h in towns. Headlights must stay on 24/7.",
+          "**Never drive off-road** — moss takes decades to recover and fines are severe."
+        ],
+        "tips": [
+          "Download the **Parka** app before leaving Reykjavík to pay sight parking in 10 seconds.",
+          "Buy sandwiches, skyr, and fruit at **Bónus** (pink pig logo) — groceries cost half of restaurant prices."
+        ],
+        "webcams": [
+          { "name": "Road.is live road cameras", "url": "https://umferdin.is/en" },
+          { "name": "Icelandic Met Office weather", "url": "https://en.vedur.is/" }
+        ]
+      },
+      {
+        "id": "snaefellsnes",
+        "name": "Snæfellsnes Peninsula",
+        "country": "Iceland",
+        "lat": 64.9245,
+        "lon": -23.3069,
+        "art": "snaefellsnes",
+        "travel": "2 h 15 min drive",
+        "cost": "ISK 26,000 (~€175)",
+        "mins": 135,
+        "mode": "car",
+        "by": "Rental car north through Hvalfjörður tunnel",
+        "go": "Drive north via Borgarnes to Ytri Tunga seal beach, Búðir black church, and Arnarstapi.",
+        "back": "Loop past Kirkjufell mountain and Stykkishólmur back to Reykjavík.",
+        "stay": "Day loop or 1 night in Stykkishólmur",
+        "eat": "Fish soup at Narfeyrarstofa in Stykkishólmur",
+        "pass": "Free sights; small parking fees at Kirkjufellsfoss",
+        "see": ["Búðakirkja black church", "Arnarstapi coastal basalt arches", "Kirkjufell & Kirkjufellsfoss", "Ytri Tunga seal beach"],
+        "pros": ["'Iceland in miniature' — glacier, black church, seals, and volcanic cliffs in one loop", "Noticeably quieter than the Golden Circle"],
+        "cons": ["Long day (~420 km) if done without an overnight stay"],
+        "walkWhy": "Easy coastal walk between Arnarstapi and Hellnar villages along basalt sea cliffs.",
+        "stops": [
+          { "id": "arnarstapi", "name": "Arnarstapi Harbour", "lat": 64.769, "lon": -23.625, "mins": 20, "note": "Start at the basalt sea arches and Bárður Snæfellsás stone statue." },
+          { "id": "gatklettur", "name": "Gatklettur Arch", "lat": 64.766, "lon": -23.627, "mins": 15, "note": "Natural circular stone arch carved by North Atlantic waves." },
+          { "id": "hellnar", "name": "Hellnar Cove & Fjöruhúsið", "lat": 64.751, "lon": -23.649, "mins": 40, "note": "Tiny cliffside café overlooking the cove — great coffee and waffles." }
+        ]
+      }
+    ]
+  },
+  "dayTrips": [
+    {
+      "id": "golden-circle",
+      "name": "Golden Circle",
+      "lat": 64.3104,
+      "lon": -20.3024,
+      "art": "golden-circle",
+      "travel": "45 min to first stop",
+      "by": "Car or guided minibus",
+      "ticket": "Free entry (parking ~1,000 ISK/stop)",
+      "cost": "ISK 6,000–14,000",
+      "why": "Iceland's classic 230 km loop: tectonic rift valley, erupting geyser, and one of Europe's most powerful waterfalls.",
+      "season": "Easy in May with 19+ hours of daylight",
+      "mins": 45,
+      "mode": "car",
+      "go": "Head east on Route 1 → Route 36 to Þingvellir, then Geysir and Gullfoss.",
+      "back": "Return via Kerið crater lake or Secret Lagoon in Flúðir.",
+      "stay": "Allow 6–7 hours at a relaxed pace.",
+      "take": "Add Friðheimar tomato greenhouse for lunch — book a table 2 weeks ahead.",
+      "see": ["Þingvellir Almannagjá gorge", "Strokkur erupting geyser", "Gullfoss canyon waterfall", "Kerið volcanic crater"],
+      "pros": ["Closest major loop to Reykjavík", "Great roads and easy walks"],
+      "cons": ["Busiest between 11:00 and 15:00 — go early or late afternoon"]
+    },
+    {
+      "id": "blue-lagoon",
+      "name": "Blue Lagoon & Reykjanes",
+      "lat": 63.8804,
+      "lon": -22.4495,
+      "art": "blue-lagoon",
+      "travel": "45 min from Reykjavík (20 min from KEF)",
+      "by": "Car or Destination Blue Lagoon bus",
+      "ticket": "Pre-booked timed entry required",
+      "cost": "from ISK 11,990 (~€80)",
+      "why": "Milky-blue silica-rich geothermal water surrounded by dark mossy lava fields — easy to combine with arrival or departure.",
+      "season": "Open year-round; book 2–4 weeks ahead",
+      "mins": 45,
+      "mode": "bus",
+      "go": "Direct shuttle from BSI bus terminal or 20 min drive from Keflavík Airport.",
+      "back": "Shuttles run hourly back to Reykjavík or straight to KEF.",
+      "stay": "Allow 2.5–3 hours in the water.",
+      "take": "Comfort tier includes towel, silica mud mask, and one drink — no need to upgrade unless you want a robe.",
+      "see": ["Geothermal lagoon", "Silica mud mask bar", "Bridge Between Continents (15 min drive)"],
+      "pros": ["Luggage storage on site makes arrival/departure visits effortless", "Iconic surreal landscape"],
+      "cons": ["Pricey compared with public pools; always check SafeTravel.is for Reykjanes alerts"]
+    }
+  ],
+  "excursions": [
+    {
+      "id": "reykjavik-walk",
+      "dayTrip": "golden-circle",
+      "title": "Downtown Reykjavík Walk",
+      "dates": ["2027-05-15"],
+      "country": "Iceland",
+      "summary": "A relaxed 3 km loop linking Reykjavík's hilltop church, rainbow street, pond, Old Harbour, and Harpa's glass facade.",
+      "getThere": {
+        "from": "Center Hotels Laugavegur",
+        "legs": [{ "mode": "walk", "line": "On foot", "from": "Hotel", "to": "Hallgrímskirkja", "minutes": 10, "note": "Walk up Barónsstígur" }]
+      },
+      "back": "Ends at Harpa, a flat 15 min stroll back along Laugavegur.",
+      "walkWhy": "Everything in central Reykjavík (101) is compact and walkable — no car or bus needed.",
+      "plan": [
+        { "time": "09:30", "label": "Brauð & Co bakery", "detail": "Fresh cardamom and cinnamon buns", "mode": "walk" },
+        { "time": "10:00", "label": "Hallgrímskirkja tower", "detail": "Lift to the top for 360° city views (1,400 ISK)", "mode": "walk" },
+        { "time": "11:15", "label": "Tjörnin Pond & City Hall", "detail": "See the giant 3D relief map of Iceland inside City Hall (free)", "mode": "walk" },
+        { "time": "13:00", "label": "Old Harbour & Harpa", "detail": "Harbour lunch + walk inside Harpa's glass hall", "mode": "walk" }
+      ],
+      "stops": [
+        { "id": "hotel", "name": "Hotel (Laugavegur)", "lat": 64.1445, "lon": -21.9195, "kind": "station", "note": "Starting point on the main shopping street." },
+        { "id": "church", "name": "Hallgrímskirkja", "lat": 64.1417, "lon": -21.9266, "mins": 10, "art": "hallgrimskirkja", "note": "Inspired by Iceland's hexagonal basalt lava columns. Tower lift opens at 09:00." },
+        { "id": "rainbow", "name": "Rainbow Street", "lat": 64.1449, "lon": -21.9308, "mins": 5, "note": "Skólavörðustígur painted rainbow street with wool shops and cafés." },
+        { "id": "pond", "name": "Tjörnin & City Hall", "lat": 64.1462, "lon": -21.9422, "mins": 10, "note": "Step inside City Hall for the free giant 3D terrain map of all of Iceland." },
+        { "id": "harpa", "name": "Harpa Concert Hall", "lat": 64.1504, "lon": -21.9326, "mins": 10, "art": "harpa", "note": "Shimmering glass concert hall right on the harbour edge." }
+      ],
+      "walkOrder": ["hotel", "church", "rainbow", "pond", "harpa"],
+      "tips": ["Tap water is pure glacial spring water — bring a refillable bottle and never buy bottled water.", "Card payment works everywhere, even for a single coffee or bus ticket."]
+    }
+  ],
+  "stayInCity": {
+    "heading": "🏙️ Taking it easy in Reykjavík?",
+    "sectionTitle": "🏙️ Slow days in Reykjavík",
+    "text": "If you skip a long drive, Reykjavík's neighbourhoods, museums, and local pools easily fill a relaxed day.",
+    "items": [
+      { "name": "Perlan Museum", "what": "Real indoor ice cave, aurora planetarium, and 360° observation deck.", "from": "10 min bus", "how": "Strætó #18", "needs": "2 h", "when": "09:00–21:00 daily · ISK 5,390" },
+      { "name": "Grótta Lighthouse", "what": "Tidal island lighthouse and geothermal footbath at the western tip of town.", "from": "15 min drive", "how": "Bus #11 or walk", "needs": "1.5 h", "when": "Check low-tide times before crossing the causeway" }
+    ]
+  },
+  "optional": [
+    {
+      "name": "Jökulsárlón Glacier Lagoon",
+      "where": "Southeast Ring Road (2.5 h past Vík)",
+      "why": "Floating blue icebergs drifting out to Diamond Beach's black sand.",
+      "from": "5 h drive",
+      "needs": "Add 1 extra night in Vík or Höfn",
+      "cost": "1,000 ISK parking (boat tours optional)",
+      "fits": "Extended South Coast road trip"
+    }
+  ],
+  "gettingAround": {
+    "modesTitle": "Know the transport",
+    "modesSub": "Rental cars, Flybus airport shuttle, Strætó city buses, and e-scooters",
+    "modes": [
+      {
+        "id": "car", "name": "Rental car (best outside Reykjavík)", "short": "Essential for the Golden Circle, South Coast, and Snæfellsnes on your own schedule.",
+        "points": [
+          "Iceland has no passenger trains; outside Reykjavík a shared rental car is faster and cheaper than tour buses.",
+          "Standard 2WD is fine for the Ring Road in May; pick a 4x4 SUV for extra comfort in wind and gravel pull-outs.",
+          "Always add Gravel Protection (GP) and Sand & Ash Protection (SAAP)."
+        ]
+      },
+      {
+        "id": "bus", "name": "Strætó city buses & Flybus", "short": "Yellow buses across Reykjavík; coaches directly from Keflavík Airport.",
+        "points": [
+          "Buy single city tickets (630 ISK) in the Klappið app — drivers do not give change.",
+          "Flybus meets every arriving flight at KEF and drops you at numbered city bus stops (Stop #10 Hlemmur for the hotel)."
+        ]
+      },
+      {
+        "id": "bike", "name": "Walking & e-scooters", "short": "Downtown 101 Reykjavík is tiny — almost everything is within 15–20 minutes on foot.",
+        "points": ["Hopp is the main local e-scooter app across central Reykjavík."]
+      }
+    ],
+    "airportTitle": "Airport (KEF) ↔ Reykjavík",
+    "airportSub": "45 min drive; Flybus, rental pickup, or taxi",
+    "airport": {
+      "previewLogo": "bus",
+      "note": "Keflavík Airport is 50 km west of Reykjavík (about 45 minutes on Route 41).",
+      "options": [
+        { "name": "Rental car picked up at KEF (split 4 ways)", "price": "~ISK 3,000 / person / day", "icon": "car", "tone": "blue", "best": true },
+        { "name": "Flybus to Reykjavík (with hotel-stop drop-off)", "price": "ISK 5,499 one way", "icon": "bus", "tone": "teal" },
+        { "name": "Taxi KEF → downtown Reykjavík", "price": "~ISK 22,000–25,000", "icon": "pin", "tone": "amber" }
+      ]
+    },
+    "rideTitle": "Driving rules & fuel",
+    "rideSub": "Speed limits, wind safety, Parka parking, and self-service petrol",
+    "ride": {
+      "intro": "Driving in Iceland is calm and scenic once you know four local quirks.",
+      "tip": "Always carry a credit card with a 4-digit PIN — unmanned rural fuel pumps require a PIN.",
+      "rulesTitle": "Key driving rules",
+      "rules": [
+        "Headlights must be on at all times, day and night.",
+        "Speed limit is 90 km/h on paved rural highways, 80 km/h on gravel, 50 km/h in towns.",
+        "In two-lane roundabouts, the **inner lane** always has right of way when exiting.",
+        "Never stop on the shoulder for photos — wait for a marked gravel pull-out (útsýnisstaður)."
+      ]
+    },
+    "save": [
+      {
+        "head": "Cars, tours & groceries",
+        "logos": ["car", "bus"],
+        "items": [
+          "Splitting one rental SUV between 4 people beats guided day-tour prices by ~50%.",
+          "Shop at **Bónus** or **Krónan** for breakfasts, trail snacks, and bottled-free tap water.",
+          "Use public geothermal pools (1,330 ISK) on normal evenings and save one splurge for Sky Lagoon or Blue Lagoon."
+        ]
+      }
+    ]
+  },
+  "tickets": {
+    "recommend": "car",
+    "why": "For 2 or more travellers, a shared rental car for excursion days plus walking in Reykjavík is the most flexible and economical setup.",
+    "options": [
+      {
+        "id": "car", "badge": "4x4", "name": "Shared Rental Car", "shortName": "Shared car", "sub": "For excursion days",
+        "price": "~ISK 11,500", "per": "per person / day (4 sharing)", "total": "ISK 35,000", "totalNote": "est. 3 days + fuel each", "color": "#2c6b9e",
+        "covers": ["Golden Circle, South Coast & Snæfellsnes at your own pace", "Airport pickup & drop-off included", "Visit waterfalls early/late with zero tour crowds"],
+        "catch": ["Parking fees (~1,000 ISK) at major waterfalls", "One driver must stay 0.0% alcohol"]
+      },
+      {
+        "id": "tours", "badge": "BUS", "name": "Guided Minibus Tours", "shortName": "Guided tours", "sub": "Zero driving",
+        "price": "ISK 14,000–22,000", "per": "per tour", "total": "ISK 58,000", "totalNote": "3 day tours + Flybus", "color": "#408335",
+        "covers": ["Local guide commentary & zero winter/wind driving stress", "Pick-up right at Bus Stop #10 Hlemmur"],
+        "catch": ["Fixed 30–45 min stops at each sight", "More expensive for groups of 3+"]
+      }
+    ]
+  },
+  "sim": {
+    "intro": "Iceland is in the EEA roaming zone (so UK/EU SIMs often roam cheaply or free). Non-EU travellers can activate an eSIM before boarding.",
+    "options": [
+      {
+        "id": "esim", "name": "Travel eSIM (Airalo / Holafly / Síminn)", "when": "Before flying", "icon": "live", "tone": "blue", "best": true,
+        "price": "~€12–18", "data": "5–10 GB for 15 days",
+        "points": ["Install on Wi-Fi before departure; turns on the moment you land at KEF.", "Síminn has the strongest Ring Road and rural coverage."]
+      },
+      {
+        "id": "kef", "name": "Síminn prepaid SIM at KEF", "when": "On arrival", "icon": "pin", "tone": "teal",
+        "price": "~ISK 3,400", "data": "10 GB + local calls",
+        "points": ["Available at the 10-11 convenience store in KEF arrivals hall.", "Helpful if your phone does not support eSIM."]
+      }
+    ],
+    "tips": ["Download offline Google Maps for all of Iceland before leaving Wi-Fi."],
+    "checked": "Check your home carrier's EEA roaming cap before buying an extra SIM."
+  },
+  "food": {
+    "kicker": "🍽️ Food to try",
+    "heading": "What to eat in Iceland, and where",
+    "intro": "Fresh North Atlantic fish, slow-cooked lamb soup, cardamom bakery buns, and creamy skyr. Eating out is pricey — mix one memorable dinner with great bakeries and soup bars.",
+    "cats": [["bakery", "Bakery"], ["soup", "Soups & mains"], ["street", "Quick bites"]],
+    "meals": [
+      ["morning", "Morning", "Bakeries & coffee"],
+      ["lunch", "Lunch", "Warm soups & quick stops"],
+      ["dinner", "Dinner", "Local classics"]
+    ],
+    "items": [
+      {
+        "id": "kanilsnudar", "name": "Kanilsnúðar (cinnamon buns)", "cat": "bakery", "meal": "morning", "veg": true,
+        "what": "Warm, gooey sourdough cinnamon and cardamom rolls baked all morning.",
+        "where": "Brauð & Co", "area": "Frakkastígur (101)", "from": "7 min walk", "cost": "ISK 890 (~€6)",
+        "know": "Go before 09:00 while trays come straight out of the oven."
+      },
+      {
+        "id": "skyr", "name": "Ísey Skyr & Rúgbrauð", "cat": "bakery", "meal": "morning", "veg": true,
+        "what": "Thick, high-protein Icelandic cultured dairy paired with sweet geothermally baked dark rye bread.",
+        "where": "Hotel breakfast or Bónus", "area": "Everywhere", "from": "2 min walk", "cost": "ISK 350–600",
+        "know": "Try rye bread warm with salted Icelandic butter."
+      },
+      {
+        "id": "kjotsupa", "name": "Kjötsúpa (Icelandic lamb soup)", "cat": "soup", "meal": "lunch", "veg": false,
+        "what": "Hearty clear broth with free-range lamb, root vegetables, and herbs — often with free refills.",
+        "where": "Svarta Kaffið or The Soup Company", "area": "Laugavegur / Vík", "from": "6 min walk", "cost": "ISK 2,850 (~€19)",
+        "know": "Svarta Kaffið serves two soups daily in hollowed-out bread bowls — one meat, one vegetarian."
+      },
+      {
+        "id": "pylsur", "name": "Pylsur (Icelandic hot dog)", "cat": "street", "meal": "lunch", "veg": false,
+        "what": "Snap-casing lamb hot dog topped with raw and crispy fried onions, sweet brown mustard, and remoulade.",
+        "where": "Bæjarins Beztu Pylsur", "area": "Tryggvagata (Harbour)", "from": "15 min walk", "cost": "ISK 750 (~€5)",
+        "know": "Order 'eina með öllu' (one with everything)."
+      },
+      {
+        "id": "plokkfiskur", "name": "Plokkfiskur (fish stew)", "cat": "soup", "meal": "dinner", "veg": false,
+        "what": "Creamy mashed fresh cod or haddock with potatoes and onions, served bubbling hot with dark rye bread.",
+        "where": "Café Loki or Messinn", "area": "Opposite Hallgrímskirkja", "from": "10 min walk", "cost": "ISK 3,400–4,200",
+        "know": "Café Loki overlooks Hallgrímskirkja and also serves rye-bread ice cream."
+      },
+      {
+        "id": "veg-bowl", "name": "Roasted root & flatbread bowl", "cat": "soup", "meal": "dinner", "veg": true,
+        "what": "Greenhouse-grown Icelandic tomatoes, roasted root veg, and sourdough flatbread.",
+        "where": "Hlemmur Mathöll (food hall)", "area": "Hlemmur", "from": "2 min walk", "cost": "ISK 2,600 (~€17)",
+        "know": "Great group spot right beside the hotel — everyone picks from a different stall."
+      }
+    ],
+    "tips": [
+      "Tipping is **not expected** in Iceland; service is included in menu prices.",
+      "Tap water is free and tastes like bottled mineral water — ask for tap water at every restaurant.",
+      "Alcohol is only sold at state **Vínbúðin** stores (limited hours) or KEF duty-free on arrival."
+    ],
+    "words": [
+      ["Kjötsúpa", "Traditional lamb and root-vegetable soup"],
+      ["Plokkfiskur", "Creamy Icelandic fish and potato stew"],
+      ["Rúgbrauð", "Dense, slightly sweet geothermal rye bread"],
+      ["Takk", "Thank you"]
+    ]
+  },
+  "checklist": [
+    {
+      "group": "Documents", "icon": "passport", "tone": "amber",
+      "items": [
+        { "id": "passport", "text": "Passport & Schengen visa (if needed)", "detail": "Valid 3+ months beyond departure" },
+        { "id": "license", "text": "Driving licence + credit card in driver's name", "detail": "Physical card with 4-digit PIN for fuel pumps" },
+        { "id": "insurance", "text": "Travel & rental excess insurance", "detail": "Save PDF offline on phone" }
+      ]
+    },
+    {
+      "group": "Bookings", "icon": "ticket", "tone": "blue",
+      "items": [
+        { "id": "lagoon", "text": "Pre-book Sky Lagoon or Blue Lagoon slot", "detail": "Evening slots sell out 2–3 weeks ahead" },
+        { "id": "car-book", "text": "Confirm rental car & gravel insurance", "detail": "Inspect windshield and doors at KEF pickup" }
+      ]
+    },
+    {
+      "group": "Money and phone", "icon": "wallet", "tone": "teal",
+      "items": [
+        { "id": "cards", "text": "Zero-FX card (no cash needed)", "detail": "Cards & Apple/Google Pay work everywhere in Iceland" },
+        { "id": "apps", "text": "Install Parka, Klappið, SafeTravel & offline Maps", "detail": "Set up before landing" }
+      ]
+    },
+    {
+      "group": "Packing", "icon": "shirt", "tone": "green",
+      "items": [
+        { "id": "shell", "text": "Windproof & waterproof outer jacket + trousers", "detail": "Umbrellas break in Icelandic wind" },
+        { "id": "boots", "text": "Waterproof hiking shoes & warm wool socks", "detail": "Essential for waterfalls and wet trails" },
+        { "id": "swim", "text": "Swimwear, quick-dry towel & sleep mask", "detail": "May nights stay bright past midnight" }
+      ]
+    }
+  ],
+  "nearby": {
+    "hotel": {
+      "title": "Near the hotel",
+      "items": [
+        { "name": "Hlemmur Mathöll", "kind": "food", "walk": 2, "note": "Indoor food hall with bakery, tacos, ramen, and wine bar", "lat": 64.1433, "lon": -21.9141 },
+        { "name": "Sundhöllin Pool", "kind": "bath", "walk": 5, "note": "Local geothermal hot tubs & steam rooms (1,330 ISK)", "lat": 64.1424, "lon": -21.9222 },
+        { "name": "Brauð & Co", "kind": "coffee", "walk": 7, "note": "Warm sourdough cinnamon buns from 06:30", "lat": 64.1436, "lon": -21.9277 },
+        { "name": "Bónus Supermarket", "kind": "shop", "walk": 8, "note": "Cheapest groceries for road-trip snacks & skyr", "lat": 64.1453, "lon": -21.9288 },
+        { "name": "Hallgrímskirkja", "kind": "sight", "walk": 10, "note": "Iconic basalt-column church & viewpoint tower", "lat": 64.1417, "lon": -21.9266 }
+      ]
+    }
+  },
+  "phrases": [
+    ["Góðan daginn", "Good day / Hello", "GOH-than DAH-yin"],
+    ["Takk fyrir", "Thank you", "tahk FIH-rir"],
+    ["Hæ", "Hi (casual)", "high"],
+    ["Já / Nei", "Yes / No", "yow / nay"],
+    ["Afsakið", "Excuse me / Sorry", "AHF-sah-kith"],
+    ["Skál!", "Cheers!", "skowl"]
+  ],
+  "tips": [
+    "Check **vedur.is** (weather) and **road.is** (roads) every morning before setting out — conditions shift quickly.",
+    "Never buy bottled water in Iceland: cold tap water comes straight from natural springs.",
+    "Bring a sleep mask in May — sunset is after 22:30 and the sky never goes completely black.",
+    "Hold car doors firmly when opening them in coastal wind; wind damage is a common rental surprise.",
+    "Every public town pool (**sundlaug**) has outdoor geothermal hot tubs for ~1,330 ISK — shower thoroughly before entering."
+  ],
+  "prices": [
+    { "item": "Coffee & cinnamon bun", "price": "ISK 1,500 (~€10)" },
+    { "item": "Lamb hot dog (pylsa)", "price": "ISK 750 (~€5)" },
+    { "item": "Bread-bowl soup lunch", "price": "ISK 2,850 (~€19)" },
+    { "item": "Public geothermal pool", "price": "ISK 1,330 (~€9)" },
+    { "item": "Sit-down dinner main", "price": "ISK 4,200–6,000" },
+    { "item": "Major waterfall parking", "price": "ISK 1,000" }
+  ],
+  "map": {
+    "homeCountry": "Iceland",
+    "cityLabels": [
+      { "name": "101 Miðborg", "lat": 64.1466, "lon": -21.935, "kind": "district" },
+      { "name": "Old Harbour", "lat": 64.152, "lon": -21.944, "kind": "spot" },
+      { "name": "Hlemmur", "lat": 64.1433, "lon": -21.9141, "kind": "district" },
+      { "name": "Perlan", "lat": 64.1294, "lon": -21.919, "kind": "spot" },
+      { "name": "Grótta", "lat": 64.1645, "lon": -22.022, "kind": "spot" },
+      { "name": "Kópavogur", "lat": 64.112, "lon": -21.912, "kind": "district" }
+    ],
+    "countrySpots": {
+      "ICELAND": [64.9, -19.0]
+    },
+    "countryCores": {
+      "Iceland": [64.9, -19.0]
+    },
+    "dayTripRegion": {
+      "spots": { "SW ICELAND": [64.5, -21.0] },
+      "towns": [
+        { "n": "Selfoss", "ll": [63.933, -21.0] },
+        { "n": "Borgarnes", "ll": [64.538, -21.92] },
+        { "n": "Hella", "ll": [63.834, -20.39] }
+      ],
+      "peaksLabel": "GLACIERS",
+      "peaks": [[63.63, -19.62], [63.64, -19.12], [64.65, -20.55]]
+    }
+  },
+  "transit": {
+    "provider": "none",
+    "lineColors": { "Flybus": "#0b62c4", "Airport transfer": "#0b62c4" },
+    "boards": {}
+  },
+  "richText": {
+    "localWords": ["Sundlaug", "Heitur pottur", "Kjötsúpa", "Plokkfiskur", "Rúgbrauð", "Kanilsnúðar", "Pylsur", "Skyr", "Vínbúðin"],
+    "extraPlaces": ["Reykjavík", "Keflavík", "Hallgrímskirkja", "Harpa", "Sky Lagoon", "Blue Lagoon", "Golden Circle", "Þingvellir", "Geysir", "Gullfoss", "Seljalandsfoss", "Skógafoss", "Reynisfjara", "Vík", "Snæfellsnes", "Kirkjufell", "Hlemmur", "Laugavegur"]
+  },
+  "chat": {
+    "suggestions": [
+      "What should we pack for May weather in Iceland?",
+      "Best budget places to eat near our hotel?",
+      "How does parking work on the Golden Circle?",
+      "Sky Lagoon vs Blue Lagoon — which should we pick?"
+    ],
+    "dayExamples": {
+      "arrival": ["How does the Flybus work from KEF?", "Where can we grab a quick warm dinner on Laugavegur?"],
+      "departure": ["How early should we leave Reykjavík for KEF?", "Where is the tax-refund desk at Keflavík?"],
+      "weekend": ["What order should we drive the Golden Circle?", "Where can we eat in Vík without spending too much?"],
+      "default": ["Best local geothermal pool near the hotel?", "Is there a good bakery open early near Laugavegur?"]
+    },
+    "extraContext": "Always remind travellers to check road.is and vedur.is before driving, and warn about sneaker waves at Reynisfjara."
+  }
+}

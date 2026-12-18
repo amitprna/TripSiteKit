@@ -1,0 +1,54 @@
+/* Journal: the base for all five designs (round 3). Layout differences are .l-<layout> classes. */
+@import '../styles/round3.css';
+@import '../styles/transport.css';
+.v-journal {
+  --bg: #f5f7f9; --surface: #fff; --surface-2: #edf0f3; --ink: #17212b; --ink-2: #2c3743; --muted: #63707d; --rule: #dde2e7;
+  --accent: #2f6fb7; --accent-ink: #1f5c9e; --accent-wash: #e1edf8;
+  --shadow: 0 1px 2px rgb(20 30 40 / .05), 0 10px 28px rgb(20 30 40 / .05);
+  --map-land: #f9fafb; --map-park: #e3ede1; --map-water: #cfe0ee; --map-road: #e4e8ec; --map-text: #a3adb8;
+  --map-country: #f3f5f2; --map-home: #fbfcfb; --map-border: #d3d9de;
+  --m1: #d6dfe7; --m2: #e3e9ef; --m3: #f5f7f9;
+}
+.v-journal.is-dark {
+  --bg: #22272e; --surface: #2d333b; --surface-2: #272c33; --ink: #cdd9e5; --ink-2: #adbac7; --muted: #768390; --rule: #3d444d;
+  --accent: #6cb6ff; --accent-ink: #96d0ff; --accent-wash: #283746;
+  --shadow: 0 1px 2px rgb(0 0 0 / .4), 0 10px 28px rgb(0 0 0 / .28);
+  --map-land: #2a3038; --map-park: #2e3a33; --map-water: #2b4054; --map-road: #353c45; --map-text: #5d6874;
+  --map-country: #2d333b; --map-home: #313840; --map-border: #444c56;
+  --m1: #2d333b; --m2: #282d34; --m3: #22272e;
+}
+.j-hero { position: relative; padding-bottom: 96px; overflow: hidden; }
+.j-hero.l-compact { padding-bottom: 40px; }
+.j-backdrop { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.j-bar { position: relative; z-index: 3; display: flex; align-items: center; gap: 14px; padding: 16px clamp(16px, 3vw, 36px); flex-wrap: wrap; }
+.j-brand { font-weight: 700; font-size: 20px; color: var(--ink); letter-spacing: -0.03em; flex: 1; }
+.j-brand small { font-size: 12.5px; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-left: 8px; }
+.j-tools { display: flex; gap: 6px; }
+.j-strip { position: relative; z-index: 2; padding: 0 clamp(16px, 3vw, 36px); }
+.j-hero-in { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 30px; align-items: end; padding: 12px clamp(16px, 3vw, 36px) 0; }
+.l-stage .j-hero-in { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); }
+.l-compact .j-hero-in { grid-template-columns: minmax(0, 1fr); }
+.j-title { display: flex; gap: 22px; align-items: center; }
+.j-art { width: 170px; height: 170px; object-fit: contain; flex: none; }
+.j-title h1 { font-size: clamp(36px, 5.5vw, 62px); font-weight: 650; color: var(--ink); letter-spacing: -0.045em; line-height: 1.02; margin: 8px 0 10px; }
+.l-compact .j-title h1 { font-size: clamp(30px, 5vw, 44px); }
+.j-title p { font-size: 16.5px; margin: 0 0 10px; max-width: 52ch; }
+.j-meta { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.j-cal { padding: 10px; background: color-mix(in srgb, var(--surface) 84%, transparent); backdrop-filter: blur(6px); }
+.j-datebtn { padding: 6px; background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(6px); }
+.j-date { width: 100%; border: 0; background: none; display: flex; align-items: center; gap: 12px; padding: 8px 10px; text-align: left; color: var(--ink); }
+.j-date b { font-size: 34px; line-height: 1; letter-spacing: -0.04em; }
+.j-date > span { flex: 1; display: grid; } .j-date small { color: var(--muted); font-size: 12px; }
+.j-cal-in { padding: 6px 4px 4px; }
+.j-body { padding: 0 clamp(16px, 3vw, 36px) 150px; max-width: 1360px; margin: 0 auto; position: relative; z-index: 1; }
+.j-day { display: grid; gap: 18px; }
+.j-day.compact { max-width: 760px; margin: 0 auto; }
+.j-cols { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.j-main, .j-side { display: grid; gap: 18px; min-width: 0; }
+.guide-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 1000px) { .j-hero-in, .j-cols { grid-template-columns: minmax(0, 1fr) !important; } .j-hero { padding-bottom: 76px; } }
+@media (max-width: 640px) {
+  .j-nav span { display: none; } .j-nav button { padding: 7px 9px; }
+  .j-art { width: 96px; height: 96px; } .j-title { gap: 12px; align-items: flex-start; }
+  .j-brand small { display: none; } .guide-pair { grid-template-columns: minmax(0, 1fr); }
+}

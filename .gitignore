@@ -1,0 +1,20 @@
+# Secrets and private local state
+.env
+.env.local
+**/.env
+!**/.env.example
+.secrets/
+data/local-db.json
+backup/
+
+# Local agent context
+CONTEXT.md
+
+# Dependencies and build output
+node_modules/
+dist/
+.build/
+public/art/raw/
+*.log
+.DS_Store
+Thumbs.db

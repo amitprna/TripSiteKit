@@ -1,0 +1,39 @@
+/* Trip calendar (grid / postcard) and day strip. Weekend columns are shaded; colours carry meaning:
+   travel = accent, weekend = route colour, office = neutral. */
+.trip-cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cal-wd { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); text-align: center; text-transform: uppercase; letter-spacing: .06em; padding: 2px 0 4px; }
+.cal-wd.we { color: var(--route); }
+.cal-cell { position: relative; border: 1px solid transparent; background: none; border-radius: 10px; padding: 6px 4px; display: grid; justify-items: center; gap: 1px; min-height: 54px; color: var(--ink-2); overflow: hidden; transition: background .2s, border-color .2s, box-shadow .2s; }
+.cal-cell.we { background: color-mix(in srgb, var(--route) 6%, transparent); }
+.cal-cell.off { color: var(--rule); align-content: center; font-size: 13px; }
+.cal-cell.off.we { background: color-mix(in srgb, var(--route) 3%, transparent); }
+.cal-cell:not(.off):hover { background: var(--surface); border-color: var(--rule); }
+.cal-cell.on { background: var(--surface); border-color: var(--hl); box-shadow: 0 8px 20px color-mix(in srgb, var(--hl) 22%, transparent); }
+.cal-top { display: flex; align-items: center; gap: 4px; }
+.cal-n { font-size: 16px; font-weight: 650; color: var(--ink); }
+.cal-cell.off .cal-n { color: var(--rule); font-weight: 400; }
+.cal-emoji { font-size: 12px; transition: transform .25s; } .cal-cell:hover .cal-emoji { transform: translateY(-1px) rotate(-8deg); }
+.cal-ic { color: var(--muted); }
+.cal-k { font-size: 10px; color: var(--muted); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 2px; }
+.cal-cell.k-travel .cal-k, .cal-cell.k-travel .cal-ic { color: var(--accent-ink); }
+.cal-cell.k-weekend .cal-k, .cal-cell.k-weekend .cal-ic { color: var(--route); }
+.cal-cell.today .cal-n { color: var(--hl); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+/* postcard: painted thumbnails inside cells */
+.cal-postcard .cal-cell { min-height: 96px; align-content: end; padding-top: 52px; background: var(--surface); border-color: var(--rule); }
+.cal-postcard .cal-cell.we { background: color-mix(in srgb, var(--route) 5%, var(--surface)); }
+.cal-postcard .cal-cell.off { background: transparent; border-color: transparent; padding-top: 6px; }
+.cal-art { position: absolute; top: 3px; left: 50%; width: 56px; height: 56px; object-fit: contain; transform: translateX(-50%); transition: transform .3s; }
+.cal-postcard .cal-cell:hover .cal-art { transform: translateX(-50%) scale(1.06); }
+.tp.is-dark .cal-art { -webkit-mask-image: radial-gradient(closest-side, #000 70%, transparent 100%); mask-image: radial-gradient(closest-side, #000 70%, transparent 100%); }
+
+.day-strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 8px; }
+.strip-day { flex: none; width: 58px; border: 1px solid var(--rule); background: var(--surface); border-radius: 14px; padding: 7px 0 6px; display: grid; justify-items: center; gap: 1px; color: var(--ink-2); transition: border-color .2s, box-shadow .2s, transform .2s; }
+.strip-day:hover { transform: translateY(-2px); }
+.strip-day.we { background: color-mix(in srgb, var(--route) 6%, var(--surface)); }
+.strip-day.on { border-color: var(--hl); box-shadow: 0 8px 20px color-mix(in srgb, var(--hl) 22%, transparent); }
+.sd-w { font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.strip-day.we .sd-w { color: var(--route); }
+.sd-n { font-size: 19px; font-weight: 700; color: var(--ink); line-height: 1.1; }
+.strip-day.today .sd-n { color: var(--hl); }
+.sd-t { font-size: 11px; color: var(--muted); display: inline-flex; gap: 2px; align-items: center; }
+@media (max-width: 520px) { .cal-cell { min-height: 46px; padding: 4px 2px; } .cal-k { display: none; } .cal-postcard .cal-cell { min-height: 70px; padding-top: 40px; } .cal-art { width: 40px; height: 40px; } }
