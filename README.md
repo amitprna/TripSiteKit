@@ -11,6 +11,18 @@ Give everyone on your trip one link with the daily plan, flights, interactive ma
 - **Built-in AI trip assistant:** Answers questions using the itinerary, each person's flights and notes, and live web search when needed.
 - **Ready for any destination:** Includes an Iceland itinerary out of the box, plus [AGENTS.md](AGENTS.md) and a portable skill so an AI coding agent can rebuild it for Japan, Italy, Switzerland, or anywhere else in one request.
 
+![Day plan showing the trip header, collapsible calendar, scaled flight curves with time-of-day skies, layover steps, and local phrase card](docs/screenshots/day.png)
+
+<details>
+<summary><strong>More screenshots (interactive maps, getting around, dark mode, sign-in)</strong></summary>
+
+| | |
+|---|---|
+| ![Interactive trips map with Natural Earth coastline, travel-time chips, and route details](docs/screenshots/trips.png)<br>**Interactive trip maps & options** | ![Before you go page with Getting Around accordion, Save money tips, and editable checklist tiles](docs/screenshots/prep.png)<br>**Getting around & editable checklist** |
+| ![Dark mode day plan with the built-in Trip assistant chat window open](docs/screenshots/dark.png)<br>**Dark mode & AI trip assistant** | ![Passphrase sign-in gate with departure city selector over illustrated landscape](docs/screenshots/signin.png)<br>**No-account passphrase sign-in** |
+
+</details>
+
 ## Get started with an AI agent (fastest)
 
 **You need:** An AI coding agent (such as Antigravity, Claude Code, Codex, or Cursor) and Node.js 20+.

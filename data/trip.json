@@ -307,8 +307,8 @@
           "**Never drive off-road** — moss takes decades to recover and fines are severe."
         ],
         "tips": [
-          "Download the **Parka** app before leaving Reykjavík to pay sight parking in 10 seconds.",
-          "Buy sandwiches, skyr, and fruit at **Bónus** (pink pig logo) — groceries cost half of restaurant prices."
+          "Download the Parka app before leaving Reykjavík to pay sight parking in 10 seconds.",
+          "Buy sandwiches, skyr, and fruit at Bónus (pink pig logo) — groceries cost half of restaurant prices."
         ],
         "webcams": [
           { "name": "Road.is live road cameras", "url": "https://umferdin.is/en" },
@@ -485,7 +485,7 @@
       "rules": [
         "Headlights must be on at all times, day and night.",
         "Speed limit is 90 km/h on paved rural highways, 80 km/h on gravel, 50 km/h in towns.",
-        "In two-lane roundabouts, the **inner lane** always has right of way when exiting.",
+        "In two-lane roundabouts, the inner lane always has right of way when exiting.",
         "Never stop on the shoulder for photos — wait for a marked gravel pull-out (útsýnisstaður)."
       ]
     },
@@ -495,7 +495,7 @@
         "logos": ["car", "bus"],
         "items": [
           "Splitting one rental SUV between 4 people beats guided day-tour prices by ~50%.",
-          "Shop at **Bónus** or **Krónan** for breakfasts, trail snacks, and bottled-free tap water.",
+          "Shop at Bónus or Krónan for breakfasts, trail snacks, and bottled-free tap water.",
           "Use public geothermal pools (1,330 ISK) on normal evenings and save one splurge for Sky Lagoon or Blue Lagoon."
         ]
       }
@@ -585,9 +585,9 @@
       }
     ],
     "tips": [
-      "Tipping is **not expected** in Iceland; service is included in menu prices.",
+      "Tipping is not expected in Iceland; service is included in menu prices.",
       "Tap water is free and tastes like bottled mineral water — ask for tap water at every restaurant.",
-      "Alcohol is only sold at state **Vínbúðin** stores (limited hours) or KEF duty-free on arrival."
+      "Alcohol is only sold at state Vínbúðin stores (limited hours) or KEF duty-free on arrival."
     ],
     "words": [
       ["Kjötsúpa", "Traditional lamb and root-vegetable soup"],
@@ -649,11 +649,11 @@
     ["Skál!", "Cheers!", "skowl"]
   ],
   "tips": [
-    "Check **vedur.is** (weather) and **road.is** (roads) every morning before setting out — conditions shift quickly.",
+    "Check vedur.is (weather) and road.is (roads) every morning before setting out — conditions shift quickly.",
     "Never buy bottled water in Iceland: cold tap water comes straight from natural springs.",
     "Bring a sleep mask in May — sunset is after 22:30 and the sky never goes completely black.",
     "Hold car doors firmly when opening them in coastal wind; wind damage is a common rental surprise.",
-    "Every public town pool (**sundlaug**) has outdoor geothermal hot tubs for ~1,330 ISK — shower thoroughly before entering."
+    "Every public town pool (sundlaug) has outdoor geothermal hot tubs for ~1,330 ISK — shower thoroughly before entering."
   ],
   "prices": [
     { "item": "Coffee & cinnamon bun", "price": "ISK 1,500 (~€10)" },
